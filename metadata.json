@@ -1,0 +1,8 @@
+{
+  "name": "Knox Pro Assistant",
+  "description": "A high-performance AI assistant platform with multimodal capabilities, real-time voice chat, and document intelligence.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
